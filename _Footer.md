@@ -1,0 +1,10 @@
+# ENGINEERING EXPLORATION
+## TEAM 13 MEMBERS INFO
+
+
+|SL.NO|TEAM MEMBER NAME|ROLL NO.|USN NO.|GITHUB USERNAME|
+|-----|----------------|--------|-------|---------------|
+|1|Kiran B Mallapur|246|01FE22BME022|kiranbmallapur|
+|2|Bharat Talawar|247|01FE22BMEO23|01FE22BME023|
+|3|Poorvi R Hosamani|211|01FE22BCV037|poorvihosamani|
+|4|Rohit Jadhav|212|01FE22BCV038|Rohit333-stack|
