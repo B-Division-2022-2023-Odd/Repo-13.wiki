@@ -61,3 +61,12 @@ https://youtu.be/J8-qwAzsvn4
 |2|Piezo sensor, Arduino Uno|KIV Ziner diode 1N Resistor|Drum|Arduino Drum using Piezo sensor and Arduino Uno|A person should be present to play the drum|https://youtu.be/bmqbXa3qDog ,Beginner to pro (video)| 
 |3|Ada Fruit Microfine Amplifier breakout Arduino mega 2500,5V 40A Power supply## |Neo Pirel Strip,Soldering Iron,Lasaer cutter, Glue gun|UW Leaser drums|drum boxes were fabricated in maker space, and when it hit create a mid signal that can be computed and turneed into any sound imaginable|Visual display takes microphone's inout, and runs the fast fourier transform algorithm on it to get list of amplitudes across dif frequencies and display that on set Neopires strips|https://create.arduino.cc/projecthub/laser-drums/uw-makeathon-laser-drums-3f1bde|
 
+# PROBLEM DEFINITION
+
+Design a  semi automatic machine, which should able to play flute and produces a melody of flute also entertain the user. It should be portable and user friendly. Machine must not exceed the volumer of 2f*2f*2f and it's weight should be less than 1kg. The mahine is to be played in presence of the user and should be acknowlaged by the user. The maximum budget to build the machine should not be exceed RS.3000/-. And it has to work for 3hrs continuously. The materials used should be safe for the kids to use without any sharp edges.The machine should be aesthetically pleasing.
+
+## NEED STATEMEMNT : Flute
+
+
+
+## Question and Answers
