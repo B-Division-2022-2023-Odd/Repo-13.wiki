@@ -156,3 +156,15 @@ In the presence of user | Display number of tunes available | Indicate in the pr
   |   |   |  
   | Allow the user to select the tune | Acknowledge the user | It should play two tunes
 
+
+
+
+  |   |  
+-- | -- | --
+  | Activity 2.2  : Subsystem List
+  | SL. No. | Subsystem
+  | 1 | sensing
+  | 2 | display
+  | 3 | user indication
+  | 4 | play tune
+
