@@ -113,23 +113,10 @@ Activity 1 |   |  
   |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
   |   |   |   |   |   |  
-  | Activity 2 - Function Tree (Paste Image Below)
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
+  | Activity 2 - Function Tree (Paste Image Below)|
+   
+![Screenshot (6)](https://user-images.githubusercontent.com/119522184/212650902-dad205ad-d52d-4c85-a8a7-6311e9ee3570.png)
+
 
 ## Pugh Chart
 
