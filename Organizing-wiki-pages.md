@@ -121,12 +121,25 @@ Activity 1 |   |  
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 -- | -- | -- | -- | -- | --
 1 | Switch on/off | Push Button | Touch sensor | Mobile app | Buttons
-2 | Start/stop tune sensor | IR Sensor |   |   |  
-3 | Display tunes | LCD Lights | LED lights | Mobile app |  
+2 | Start/stop tune sensor | IR Sensor |Micro servo|IR sensor |  
+3 | Display tunes | LCD Lights |LCD display | Mobile app |  
 4 | Machine on/off | remote | Switch | Buttons |  
 5 | Indication |LED light |Buzzer | Torch |  
 6 | Motor | DC | Stepper|Servo |  
 7 | Change of tune | Remote | Switch | Mobile app |  
+
+
+
+Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | --
+Switch on\off |Push button| Buttons | Mobile app |  
+Start/stop tune |Sensor| Micro servo | IR sensor |  
+Display tunes |LCD display | Mobile app | LED lights |  
+Indication |LED|Buzzer|Torch  
+Machine on/off | Remote | Buttons | Switch |  
+Motor |Dc|Servo|Stepper|  
+Change of tune | Mobile app | Remote | Switch |  
+
 
 
 
