@@ -118,6 +118,18 @@ Activity 1 |   |  
 ![Screenshot (6)](https://user-images.githubusercontent.com/119522184/212650902-dad205ad-d52d-4c85-a8a7-6311e9ee3570.png)
 
 
+Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
+-- | -- | -- | -- | -- | --
+1 | Switch on/off | Push Button | Touch sensor | Mobile app | Buttons
+2 | Start/stop tune sensor | IR Sensor |   |   |  
+3 | Display tunes | LCD Lights | LED lights | Mobile app |  
+4 | Machine on/off | remote | Switch | Buttons |  
+5 | Indication |   |   |   |  
+6 | Motor |   |   |   |  
+7 | Change of tune | Remote | Switch | Mobile app |  
+
+
+
 ## Pugh Chart
 
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
