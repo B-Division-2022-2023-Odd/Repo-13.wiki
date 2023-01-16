@@ -157,14 +157,40 @@ In the presence of user | Display number of tunes available | Indicate in the pr
   | Allow the user to select the tune | Acknowledge the user | It should play two tunes
 
 
-
+## Subsystem List
 
   |   |  
 -- | -- | --
-  | Activity 2.2  : Subsystem List
+  
   | SL. No. | Subsystem
   | 1 | sensing
   | 2 | display
   | 3 | user indication
   | 4 | play tune
+
+
+## Interaction Details
+
+  | sensing | sense the user | Subsystem 3 |  
+-- | -- | -- | -- | --
+  | Spatial | yes |   |  
+  | Data | yes |   |  
+  | Material | no |   |  
+  |   |   |   |  
+  |   |   |   |  
+  | display | number of tunes | user selection |  
+  | Spatial | yes | yes |  
+  | Data | yes | no |  
+  | Material | no | no |  
+  |   |   |   |  
+  | user indication | in the presence of user | Acknoweledge the user |  
+  | Spatial | yes | yes |  
+  | Data | no | yes |  
+  | Material | yes | yes |  
+  |   |   |   |  
+  | play tune | play the tune as per user input | It should play two tunes |  
+  | Spatial | yes | yes |  
+  | Data | yes | yes |  
+  | Material | yes | no |  
+  |   |   |   |  
 
