@@ -124,8 +124,8 @@ Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 2 | Start/stop tune sensor | IR Sensor |   |   |  
 3 | Display tunes | LCD Lights | LED lights | Mobile app |  
 4 | Machine on/off | remote | Switch | Buttons |  
-5 | Indication |   |   |   |  
-6 | Motor |   |   |   |  
+5 | Indication |LED light |Buzzer | Torch |  
+6 | Motor | DC | Stepper|Servo |  
 7 | Change of tune | Remote | Switch | Mobile app |  
 
 
