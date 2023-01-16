@@ -131,4 +131,16 @@ Activity 1 |   |  
   |   |   |   |   |   |  
   |   |   |   |   |   |  
 
+## Pugh Chart
+
+Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
+-- | -- | -- | -- | -- | --
+Safety | 9 | Datum | (++) | (+) | (+)
+Ease of use | 5 | Datum | (+) | (-) | (-)
+Portability | 4 | Datum | (++) | (+) | (+)
+Use of standard parts | 6 | Datum | (+) | (+) | (+)
+Cost | 8 | Datum | (++) | (+) | (-)
+Score(+) |   | 0 | 53 | 27 | 19
+Score (-) |   | 0 | 9 | 5 | 13
+Total |   | 0 | 53 | 22 | 6
 
