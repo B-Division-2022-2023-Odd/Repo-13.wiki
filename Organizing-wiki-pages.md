@@ -45,3 +45,11 @@ https://youtu.be/J8-qwAzsvn4
 |2|Spark fun, jumper wires 1, Bread board, Arduino, Stempedia evive starter kit| Resistor 1kohm| Piano| Using simple program mode using scratch software as programmer| Programed in evive software using m block software |Project Hub,Evive tool kit -piano made useing scratch and evive, https://create.arduino.cc/projecthub  ,   https://youtu.be/FoXk6OL8GfQ|
 |3|Arduino nano R3,Resistor, spark fun dual,H-bridge motor,voltage regulator|Push button switch, DC motor| Self playing Melodica| It produces sound by only exhaling into it |It's played by blowing air through a mouth piece that fits into a hole in the side of a instrument|https://create.arduino.cc/projecthub/touchmysound/self-playing-melodica-866128?ref=search&ref_id=self%20playing%20melodica&offset=0|
 
+## By  Bharat Prabhu Talawar
+
+|SI NO.|Electrical Components|Mechanical Components|Instruments|Functions|Mechanism|Links|
+|------|---------------------|---------------------|-----------|---------|---------|-----|
+|1|Struck tuning forks,Plucked reeds|Switch boars, buttons,keyboard|Piano|In the presence of user, piano produces some sounds|Vibrating strings through air produces sounds| https://youtu.be/NDvS2V7HbnY |
+|2|Sockets, vibrating strings|Woods cuts in conical (pipe) like structure or shapes|Bagpipe| Bagpipe was to provide music for dancing|The air in the chanter and the drones vibrates produces sounds|https://youtu.be/dS1XFYHdY6A |
+|3|Strings|Hooks, banjo pipes|Banjo|For a musician, the banjo offers acoustic power, super responsiveness to any kind of touch |When the user touches the strings, strings produces air which forms sounds |https://youtu.be/Rss0-qsnumM|
+
