@@ -143,16 +143,16 @@ Score(+) |   | 0 | 53 | 27 | 19
 Score (-) |   | 0 | 9 | 5 | 13
 Total |   | 0 | 53 | 22 | 6
 
-Product Architecture-			
-Activity 2(2.1 & 2.2) - 20 mins		Function clustering	
-		Flute playing musical bot	
-Sensing	Display	User indication	Playing flute
-			
-			
-In the presence of user	Display number of tunes available	Indicate in the presence of user	Play the tune as per user input
-			
-			
-	Allow the user to select the tune	Acknowledge the user	It should play two tunes
-			
-		
-		
+
+## Product Arhitecture and Function Clustering
+
+  |   | Flute playing musical bot |  
+-- | -- | -- | --
+Sensing | Display | User indication | Playing flute
+  |   |   |  
+  |   |   |  
+In the presence of user | Display number of tunes available | Indicate in the presence of user | Play the tune as per user input
+  |   |   |  
+  |   |   |  
+  | Allow the user to select the tune | Acknowledge the user | It should play two tunes
+
