@@ -8,6 +8,10 @@ SL.NO | TEAM MEMBER NAME | ROLL NO. | USN NO. | GITHUB USERNAME
 
 
 
+# GATHERING PERTINENT INFORMATION 
+
+## By Rohit
+
 1.MICROPIANO
 *Mechanical components:
 buttons
