@@ -92,6 +92,20 @@ Design a  semi automatic machine, which should able to play flute and produces a
 15 |   |   |   |   |  
 16 |   |   |   |   |  
 
-<!--EndFragment-->
-</body>
-</html
+ 
+##  ESTABLISHING FUNCTIONS
+
+Activity 1 |   |  
+-- | -- | --
+|SI NO. | Functions from User Perspective | Functions from Designer perspective |  
+1 | It should be light-weight | Should be simpler in design |  
+2 | It should cost less | It should be compact |  
+3 | Should play a beautiful melody | The built mechanism should be able to produce proper sound |  
+4 |   | playing back sound is great for adding audio feedback |  
+5 | Should produce variety of music | It should be able to store multiple musical  themes |  
+3 | Machine should play 3 hours continuous | Machine should stand in one place |  
+7 | User need to select the tune | Accept the tune options |  
+8 | set the time limit for  tune | turn machine on |  
+9 | interact with user friendly | turn machine off |  
+ 
+
