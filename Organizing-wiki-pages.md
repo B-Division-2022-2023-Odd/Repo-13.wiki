@@ -69,6 +69,9 @@ Design a  semi automatic machine, which should able to play flute and produces a
 
 
 
+
+
+
 ## Question and Answers
 
 
