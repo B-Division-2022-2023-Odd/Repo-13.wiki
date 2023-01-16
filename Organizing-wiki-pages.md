@@ -109,3 +109,26 @@ Activity 1 |   |  
 9 | interact with user friendly | turn machine off |  
  
 
+
+  |   |   |   |   |   |  
+-- | -- | -- | -- | -- | -- | --
+  |   |   |   |   |   |  
+  | Activity 2 - Function Tree (Paste Image Below)
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+  |   |   |   |   |   |  
+
+
