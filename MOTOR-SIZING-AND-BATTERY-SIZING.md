@@ -22,7 +22,7 @@ Torque,T=F*r
 
 Net torque=T*factor of safety
            =0.032*1.2
-           =o.0.0384kg-cm
+           =0.0.0384kg-cm
 
        
 
